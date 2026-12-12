@@ -1,0 +1,18 @@
+{
+  "name": "openv-player",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p src/domain && tsc -p src/client && tsc -p src/server"
+  },
+  "dependencies": {
+    "@openv/contracts": "workspace:*",
+    "@openv/sdk-client": "workspace:*",
+    "@openv/sdk-server": "workspace:*",
+    "@openv/shared": "workspace:*",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@openv/tooling": "workspace:*"
+  }
+}
